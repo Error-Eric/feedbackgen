@@ -1,0 +1,3 @@
+- The project lacks what needed to be a project (requirements.txt, README.md, etc.) Though I doubt if anyone would actually read it.
+
+- Many features are not implemented. But I can take my time

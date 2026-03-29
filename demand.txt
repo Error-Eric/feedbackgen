@@ -1,0 +1,51 @@
+Project description
+
+I want to create this software to automate some process in the tutoring industry. The current aim is TOEFL/IELTS/SAT/IGCSE/IB tuition industry. For each supervisor, ~10 classes, and ~5 students per class need to be maintained. The scale is pretty small. I want this to have a friendly GUI.
+
+Those in bracket may or may not be included in the demo.
+Those in double bracket should not be included in the first demo but may be added for future versions.
+
+The project may include the use of the following stuffs. Some packages may be changed if better alternatives are available. I list them just because I could support / debug better with them. Alternative architecture/language should be assessed as well. 
+
+-Python (gui)
+--tkinter
+---ttkbootstrap
+--openpyxl
+--some pseudo Microsoft excel package
+-[some offline dictionary]
+-[some voice generating from ipa]
+-[[account system and online service]]
+-[[some past paper & mark scheme data set, probably on the server]]
+-etc.
+
+The following features are desired.
+
+A student management system
+
+- Add / remove students [optionally from excel worksheet]
+- Search students by their first letters of Pinyin (it may be assumed that all students are Chinese)
+-- which should also be available in any other cases where the student needed to be inputted. 
+- [Search students by other data]
+- [Generate a student's schedule by clicking it]
+
+A class management system
+- Add / remove students [batch adding from excel worksheet]
+- Generate the feedback form of a class today
+- Manual edit the feedback form
+- This has been partially implemented
+- The feedback form should 
+
+[version control system]
+- so that they can update the program, or at least one-click uninstall and install the new version
+
+[dictation system]
+- so that they can import a list of word from excel/txt file 
+- and the system recognizes them from a built in dictionary
+- and generate tests, like having the translation shown and the teacher can give the laptop to the student and mark their input accordingly
+- if system activated through feedback form, auto grade it.
+- [another test is like having the pronunciation shown, click to hear the pronunciation and mark the spelled word]
+- [in the first version, assume the student has no device and borrows the user's  laptop.]
+
+[keyboard shortcuts]
+
+
